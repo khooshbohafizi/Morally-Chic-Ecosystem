@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Morally Chic Ecosystem · By Khooshbo Hafizi</title>
+<meta name="description" content="A crowd-sourced map of fellowships, residencies, accelerators, funding, career programmes and communities for morally ambitious people, by Khooshbo Hafizi.">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Morally Chic Ecosystem">
+<meta property="og:title" content="The Morally Chic Ecosystem">
+<meta property="og:description" content="Fellowships, residencies, accelerators, funding, career programmes and communities for people who want to work on the world’s most important problems. Crowd-sourced on LinkedIn, mapped by Khooshbo Hafizi.">
+<meta property="og:url" content="https://khooshbohafizi.github.io/Morally-Chic-Ecosystem/">
+<meta property="og:image" content="https://khooshbohafizi.github.io/Morally-Chic-Ecosystem/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Morally Chic Ecosystem: pastel floating islands with castles, by Khooshbo Hafizi">
+<meta name="twitter:image" content="https://khooshbohafizi.github.io/Morally-Chic-Ecosystem/assets/share.png">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Khooshbo Hafizi">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=27">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FFB2FF' stroke='%23000' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23000'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#index-view">Skip to the list</a>
+
+<header class="masthead">
+  <div class="masthead__frame">
+    <p class="eyebrow" id="edition">A crowd-sourced map</p>
+    <div class="sticker" aria-hidden="true"><b><svg class="word" viewBox="0 -750 5424 900" style="width:5.424em" aria-hidden="true"><use href="assets/words.svg?v=1#MORALLY" x="0" y="-750" width="5424" height="900"/></svg></b><i><svg class="word" viewBox="0 -750 1786 900" style="width:1.786em" aria-hidden="true"><use href="assets/words.svg?v=1#script-chic" x="0" y="-750" width="1786" height="900"/></svg></i><small>Make impact the<br>new prestige</small></div>
+    <h1 class="title"><span class="visually-hidden">The Morally Chic Ecosystem</span><span class="title__head" aria-hidden="true"><svg class="word" viewBox="0 -750 2200 900" style="width:2.2em" aria-hidden="true"><use href="assets/words.svg?v=1#THE" x="0" y="-750" width="2200" height="900"/></svg> <svg class="word" viewBox="0 -750 5424 900" style="width:5.424em" aria-hidden="true"><use href="assets/words.svg?v=1#MORALLY" x="0" y="-750" width="5424" height="900"/></svg> <svg class="word" viewBox="0 -750 2738 900" style="width:2.738em" aria-hidden="true"><use href="assets/words.svg?v=1#CHIC" x="0" y="-750" width="2738" height="900"/></svg> <svg class="word" viewBox="0 -750 6885 900" style="width:6.885em" aria-hidden="true"><use href="assets/words.svg?v=1#ECOSYSTEM" x="0" y="-750" width="6885" height="900"/></svg></span></h1>
+    <p class="lede">I asked LinkedIn: <strong>what’s the Y Combinator for people who want to work on the world’s most important problems?</strong> Here is what you recommended, plus what I’ve collected along the way: fellowships, residencies, accelerators, funding, career programmes and communities. Impact only.</p>
+    <p class="byline"><span>By Khooshbo Hafizi</span><a class="byline__post" id="post-link" target="_blank" rel="noopener">Read the original post ↗</a></p>
+    <dl class="stats" id="stats" aria-live="polite"></dl>
+  </div>
+</header>
+
+<nav class="controls" aria-label="Map controls">
+  <div class="controls__row">
+    <div class="search">
+      <label class="visually-hidden" for="q">Search</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search fellowships, causes, places…" aria-controls="q-results" aria-expanded="false">
+      <ul class="search__results" id="q-results" role="listbox" hidden></ul>
+    </div>
+    <fieldset class="geo" aria-label="Location">
+      <legend class="visually-hidden">Location</legend>
+      <div class="chips" id="geo-chips"></div>
+    </fieldset>
+    <div class="controls__end">
+      <div class="toggle" role="group" aria-label="View">
+        <button id="view-map" aria-pressed="true">Map</button>
+        <button id="view-grid" aria-pressed="false">List</button>
+      </div>
+    </div>
+  </div>
+  <div class="controls__row controls__row--sub">
+    <fieldset class="geo rel" aria-label="Type of opportunity">
+      <legend class="visually-hidden">Type of opportunity</legend>
+      <span class="row-label" aria-hidden="true">I’m looking for</span>
+      <div class="chips" id="type-chips"></div>
+    </fieldset>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+</nav>
+
+<main>
+  <section class="stage is-intro" id="map-view" aria-label="Opportunity map">
+    <svg id="map" role="application" aria-label="Interactive map of the Morally Chic world: one floating island for each type of opportunity. Use the list view for a plain list.">
+      <defs>
+        <clipPath id="clip-circle" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath>
+        <linearGradient id="g-cyl" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#FFF2FD"/><stop offset="1" stop-color="#F6C2F3"/></linearGradient>
+        <linearGradient id="g-wall" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FDEBFB"/></linearGradient>
+        <linearGradient id="g-roof" x1="0" x2="1"><stop offset="0" stop-color="#FFCBFC"/><stop offset="1" stop-color="#EC92E8"/></linearGradient>
+        <radialGradient id="g-dome" cx=".35" cy=".35" r=".75"><stop offset="0" stop-color="#FFE6FD"/><stop offset="1" stop-color="#EE98EA"/></radialGradient>
+        <radialGradient id="g-tree" cx=".35" cy=".35" r=".8"><stop offset="0" stop-color="#FFD3FC"/><stop offset="1" stop-color="#F09BEC"/></radialGradient>
+        <radialGradient id="g-top" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#FFFAFF"/><stop offset="1" stop-color="#FFE3FC"/></radialGradient>
+        <linearGradient id="g-icing" x1="0" x2="1"><stop offset="0" stop-color="#FFD0FD"/><stop offset=".5" stop-color="#FFB2FF"/><stop offset="1" stop-color="#EE9BEC"/></linearGradient>
+        <linearGradient id="g-fall" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#DDD6FF" stop-opacity=".9"/><stop offset="1" stop-color="#E9E2FF" stop-opacity="0"/></linearGradient>
+        <radialGradient id="g-ground" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F8C9F3"/><stop offset="1" stop-color="#F8C9F3" stop-opacity="0"/></radialGradient>
+      </defs>
+      <g id="world"></g>
+    </svg>
+    <div class="welcome" aria-hidden="true"><i><svg class="word" viewBox="0 -750 6116 900" style="width:6.116em" aria-hidden="true"><use href="assets/words.svg?v=1#script-welcome" x="0" y="-750" width="6116" height="900"/></svg></i><b><svg class="word" viewBox="0 -750 5424 900" style="width:5.424em" aria-hidden="true"><use href="assets/words.svg?v=1#MORALLY" x="0" y="-750" width="5424" height="900"/></svg> <svg class="word" viewBox="0 -750 2738 900" style="width:2.738em" aria-hidden="true"><use href="assets/words.svg?v=1#CHIC" x="0" y="-750" width="2738" height="900"/></svg> <svg class="word" viewBox="0 -750 4096 900" style="width:4.096em" aria-hidden="true"><use href="assets/words.svg?v=1#WORLD" x="0" y="-750" width="4096" height="900"/></svg></b><small>Drag to explore. Zoom with + / − or pinch. Click an island to fly in, then any logo for details.</small></div>
+    <button type="button" class="surprise" id="surprise"><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0 -10C1.2 -2.5 2.5 -1.2 10 0C2.5 1.2 1.2 2.5 0 10C-1.2 2.5 -2.5 1.2 -10 0C-2.5 -1.2 -1.2 -2.5 0 -10z"/></svg>Surprise me</button>
+    <div class="zoom" role="group" aria-label="Zoom">
+      <button id="zoom-in" aria-label="Zoom in">+</button>
+      <button id="zoom-out" aria-label="Zoom out">−</button>
+      <button id="zoom-fit" aria-label="Back to the whole map" class="zoom__fit" title="Back to the whole map"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#fff" stroke="#000" stroke-width="1.6"/><path d="M16 4l3 12-3 12-3-12z" fill="#FFB2FF" stroke="#000" stroke-width="1.2"/><path d="M4 16l12-3 12 3-12 3z" fill="#000"/><circle cx="16" cy="16" r="2.2" fill="#fff" stroke="#000"/></svg>Overview</button>
+    </div>
+    <div class="wheel-hint" id="wheel-hint" hidden>Hold <kbd>Ctrl</kbd> or <kbd>⌘</kbd> while scrolling to zoom, or click the map first</div>
+    <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+    <div class="empty" id="map-empty" hidden>Nothing matches these filters. <button class="btn btn--link" data-reset>Reset filters</button></div>
+  </section>
+
+  <div class="mapkey" id="map-key">
+    <section class="legend" id="legend" aria-labelledby="key-title">
+      <p class="k-head"><span id="key-title">Key</span><span class="k-tip">Click a type to show only that kind of opportunity. Click it again to show everything.</span></p>
+      <ul class="legend__items" id="key-items"></ul>
+    </section>
+    <p class="hint">Drag to pan · pinch, Ctrl/⌘ + scroll, or +/− to zoom · hover for a summary · click for details and links</p>
+  </div>
+
+  <section class="index" id="index-view" aria-label="List of opportunities" hidden></section>
+  <p class="suggest" id="suggest" hidden>Is something missing? <a id="suggest-link" target="_blank" rel="noopener">Tell me in the comments on LinkedIn ↗</a></p>
+</main>
+
+<aside class="drawer" id="drawer" aria-label="Opportunity details" aria-hidden="true" tabindex="-1">
+  <button class="drawer__close" id="drawer-close" aria-label="Close details">×</button>
+  <div id="drawer-body"></div>
+</aside>
+<div class="scrim" id="scrim" hidden></div>
+
+<footer class="colophon">
+  <div class="colophon__grid">
+    <section>
+      <p class="eyebrow">Before you apply</p>
+      <p id="disclaimer" class="disclaimer"></p>
+    </section>
+    <section>
+      <p class="eyebrow">How this was made</p>
+      <p class="small" id="method"></p>
+    </section>
+    <section>
+      <p class="eyebrow">Credits</p>
+      <p class="small" id="credits"></p>
+    </section>
+  </div>
+  <div class="signoff">
+    <div class="sticker sticker--light" aria-hidden="true"><b><svg class="word" viewBox="0 -750 5424 900" style="width:5.424em" aria-hidden="true"><use href="assets/words.svg?v=1#MORALLY" x="0" y="-750" width="5424" height="900"/></svg></b><i><svg class="word" viewBox="0 -750 1786 900" style="width:1.786em" aria-hidden="true"><use href="assets/words.svg?v=1#script-chic" x="0" y="-750" width="1786" height="900"/></svg></i><small>Make impact the<br>new prestige</small></div>
+    <p><strong>Made by Khooshbo Hafizi</strong>Research, curation and design. Morally Chic: make impact the new prestige.</p>
+  </div>
+</footer>
+
+<noscript><p class="noscript">This map needs JavaScript. The data is available at <a href="data/opportunities.json">data/opportunities.json</a>.</p></noscript>
+<script src="assets/app.js?v=32" defer></script>
+</body>
+</html>
