@@ -1,0 +1,29 @@
+{
+  "author": {
+    "name": "Khooshbo Hafizi",
+    "url": "https://uk.linkedin.com/in/khooshbo"
+  },
+  "post_url": "https://www.linkedin.com/posts/khooshbo_getting-into-y-combinator-is-a-status-symbol-share-7532437811287707648-ybB2/",
+  "atlas_url": "https://khooshbohafizi.github.io/Impact-First-Atlas/",
+  "inspiration": {
+    "title": "Effective Giving Map",
+    "author": "Lorenzo",
+    "url": "https://experimenzo.github.io/effective-giving-map/"
+  },
+  "type_colors": {
+    "Fellowships": "#C2552E",
+    "Residencies & hubs": "#7B4D8C",
+    "Accelerators & incubators": "#A87B1F",
+    "Funding": "#4F5D8A",
+    "Career programmes": "#2A7A68",
+    "Communities": "#B0466A"
+  },
+  "type_defs": {
+    "Fellowships": "Selective, time-bound programmes that back a person: often paid, with a cohort and mentors.",
+    "Residencies & hubs": "A place to live or work alongside other people building for impact.",
+    "Accelerators & incubators": "Help to start or grow a charity, social venture or impact startup.",
+    "Funding": "Grants, awards and impact investors.",
+    "Career programmes": "Courses, advice and placements to move into a high-impact career.",
+    "Communities": "Networks, chapters and groups to join, often free."
+  }
+}
